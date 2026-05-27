@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tareas Cool</title>
+    <link rel="stylesheet" href="aplicacion.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-tasks"></i> Lista de Tareas </h1>
+        </header>
+        <main>
+            <section class="task-input">
+                <div class="card">
+                    <input type="text" id="titulo" placeholder="id">
+                    <textarea id="descripcion" placeholder="Ciudad"></textarea>
+                    <textarea id="descripcion2" placeholder="dia"></textarea>
+                    <textarea id="descripcion3" placeholder="hora"></textarea>
+                    <input type="text" id="descripcion4" placeholder="grados"></input>
+                    <button id="agregarTarea"><i class="fas fa-plus"></i> Añadir Temperatura</button>
+                </div>
+            </section>
+            <section class="tareasLista">
+                <div class="TPendientes">
+                    <h2><i class="fas fa-list"></i> Tareas Pendientes</h2>
+                    <ul id="tareaspendientes"></ul>
+                </div>
+                
+            </section>
+        </main>
+    </div>
+    <script src="aplicacion.js"></script>
+</body>
+</html>
+
+

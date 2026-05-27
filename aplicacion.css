@@ -1,0 +1,267 @@
+:root {
+    --primary-color: #4a90e2;
+    --secondary-color: #f39c12;
+    --background-color: #f4f7f9;
+    --card-background: #ffffff;
+    --text-color: #333333;
+    --border-radius: 10px;
+    --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: var(--primary-color);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+.card {
+    background-color: var(--card-background);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 20px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+.tareasLista {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Dos columnas */
+    gap: 20px; /* Espacio entre columnas */
+}
+.TPendientes, .TCompletadas {
+    background-color: var(--card-background);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 20px;
+}
+.tarea-pendiente, .tarea-completada {
+    display: flex; /* Usar flexbox para alinear elementos */
+    justify-content: space-between; /* Espacio entre el contenido y los botones */
+    align-items: center; /* Centrar verticalmente */
+}
+.tarea-contenido {
+    flex: 1; /* Permitir que el contenido ocupe el espacio disponible */
+}
+.tarea-acciones {
+    display: flex; /* Usar flexbox para alinear los botones */
+    align-items: center; /* Centrar verticalmente los botones */
+}
+.btn-circular {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    font-size: 20px;
+    margin-left: 10px; /* Espacio entre el texto y el botón */
+}
+.task-input input,
+.task-input textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: var(--border-radius);
+    background-color: #f0f0f0;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.task-input input:focus,
+.task-input textarea:focus {
+    background-color: #e0e0e0;
+    outline: none;
+}
+
+.task-input textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #3a7bc8;
+}
+
+.task-lists {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    background-color: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: var(--border-radius);
+    display: block; /* Cambiar a block para que el título y la descripción estén en columnas */
+    transition: background-color 0.3s ease;
+}
+
+li:hover {
+    background-color: #f0f0f0;
+}
+
+li h3 {
+    margin: 0; /* Sin margen para el título */
+}
+
+
+li p {
+    margin: 5px 0 0; /* Margen para el párrafo */
+}
+
+li button {
+    background-color: var(--secondary-color);
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+li button:hover {
+    background-color: #10ce20;
+}
+.btn-menu:hover{
+    background-color: #f53412;
+}
+.btnborradoo:hover{
+    background-color: #f53412;
+}
+.btneditado:hover{
+    background-color: var(--secondary-color);
+}
+.btncierre:hover{
+    background-color: #f53412;
+}
+.btncierre{
+    
+}
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.menu-opciones {
+    position: relative; /* Posicionamiento relativo para el menú desplegable */
+}
+
+
+.opciones {
+    position: absolute; /* Posicionamiento absoluto para el menú */
+    right: 0; /* Alinear a la derecha */
+    background-color: white; /* Fondo blanco */
+    border: 1px solid #ccc; /* Borde gris */
+    border-radius: 5px; /* Bordes redondeados */
+    z-index: 1; /* Asegurarse de que esté por encima de otros elementos */
+    display: none; /* Ocultar por defecto */
+    min-width: 100px; /* Ancho mínimo para el menú */
+}
+
+
+.opciones button {
+    display: block; /* Mostrar como bloque */
+    padding: 10px; /* Espaciado interno */
+    border: none; /* Sin borde */
+    background: none; /* Sin fondo */
+    cursor: pointer; /* Cambiar cursor a puntero */
+    width: 100%; /* Ancho completo */
+    text-align: left; /* Alinear texto a la izquierda */
+    border-radius: 0px;
+}
+
+
+.opciones button:hover {
+    border-radius: 0px;
+}
+
+.modal {
+    display: none; /* Ocultar la modal por defecto */
+    position: fixed; /* Mantener la modal en la misma posición */
+    z-index: 1; /* Asegurarse de que esté por encima de otros elementos */
+    left: 0;
+    top: 0;
+    width: 100%; /* Ancho completo */
+    height: 100%; /* Alto completo */
+    overflow: auto; /* Habilitar scroll si es necesario */
+    background-color: rgb(0,0,0); /* Color de fondo */
+    background-color: rgba(0,0,0,0.4); /* Fondo negro con opacidad */
+
+}
+
+
+/* Estilos para el contenido de la modal */
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto; /* 15% desde la parte superior y centrado */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 300px; /* Ancho de la modal */
+}
+
+/* Estilos para el botón de cerrar */
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .task-lists {
+        grid-template-columns: 1fr;
+    }
+}
